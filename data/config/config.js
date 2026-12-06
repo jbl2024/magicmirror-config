@@ -134,7 +134,8 @@ var config = {
       position: "top_center",
       config: {
         stationId: "${SNCF_STATION_ID}",
-        disruptionDetailsMode: "always",
+        disruptionDetailsMode: "intermittent",
+        disruptionDetailsInterval: 15000,
         maximumEntries: 6,
         updateInterval: 3 * 60 * 1000,
         apiKey: "${SECRET_SNCF_API_KEY}"
